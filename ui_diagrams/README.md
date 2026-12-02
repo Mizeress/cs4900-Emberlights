@@ -1,12 +1,12 @@
 # UI/UX Design
 ## Userflow
-![Userflow](ui_diagrams/userflow.png)
+![Userflow](userflow.png)
 
 ## Wireframes
-![Wireframe Overview](ui_diagrams/wireframeOverview.png)
+![Wireframe Overview](wireframeOverview.png)
 
 ## Brand Guide
-![Brand Guide](ui_diagrams/brandGuide.png)
+![Brand Guide](brandGuide.png)
 Personality
 - Explorative
 - Earthy
