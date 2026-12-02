@@ -4,7 +4,7 @@
 > *To unite listeners with the music they enjoy.*
 
 ## OUR MISSION
-> *We present randomized, genre-based playlists of songs based for the user to curate to discover new music they love.*
+> *We present randomized, genre-based playlists of songs for the user to curate and discover music they love.*
 
 ## Core User 
 > Explorative listeners who want to find new music they've never heard before.
