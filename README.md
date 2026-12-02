@@ -30,7 +30,8 @@ The app will open to a dashboard that will show the user some key statistics abo
 | **Dashboard / Homepage** | Shows the main overview of playlists and the add button | On entry to the app and when navigating between playlists | To serve as the pane to navigate between playlists and move into creating playlists or searching playlists | Home button in the top left and main landing page (backing out of most pages leads back here) | Simple webpage that pulls playlists from the database each time the load more button is pressed |
 
 ## What it looks like!
-TODO Add screenshots of the final project here
+### Create a Playlist
+![Create Playlist Page](site_screenshots/createPlaylist.png)
 
 ## Project Composition
 ### Presentation
