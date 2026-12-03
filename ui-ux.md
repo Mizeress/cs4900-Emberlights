@@ -23,3 +23,6 @@ From this screen the user can see information on one playlist.  Here they can mo
 
 ## Brand Guide
 ![Brand Guide](ui_diagrams/brandGuide.png)
+Personality
+- Explorative
+- Earthy
