@@ -33,6 +33,12 @@ The app will open to a dashboard that will show the user some key statistics abo
 ### Create a Playlist
 ![Create Playlist Page](site_screenshots/createPlaylist.png)
 
+### View/Edit Playlist
+![View/Edit Playlist Page](site_screenshots/View%3AEdit%20Playlist.png)
+
+### Confirm Song Replacement
+![Confirm Song Replacement](site_screenshots/Confirm%20Song%20Replacement.png)
+
 ## Project Composition
 ### Presentation
 [Here](Presentation.pdf) you can find our presentation of this project covering the business case, userflow/wireframe design, conceptual database model, and our API definitions!
